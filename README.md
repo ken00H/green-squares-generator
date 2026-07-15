@@ -1,0 +1,1 @@
+# green-squares-generator\n\nA simple bash script to generate commits for a specified year to fill up your GitHub contribution graph (green squares).\n\n## Usage\n\n```bash\nbash green-squares.sh\n```
